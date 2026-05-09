@@ -1,0 +1,10 @@
+{
+    /*chave e valor*/ 
+    "Nome": "Rafael Lucas",
+    "Idade": "19",
+    "Escola": "SENAI",
+    "lista": [1, 2, 3],
+    "Objetos": {
+        "cidade": "Nova Odessa"
+     }
+}
